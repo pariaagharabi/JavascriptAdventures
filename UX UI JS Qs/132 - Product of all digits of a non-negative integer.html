@@ -14,6 +14,10 @@
         function productOfDigits(n) {
             if (n === 0) return 0; // If the number is 0, return 0 as the product
             let product = 1;
+            while (n > 0) {
+                product *= n % 10; // Multiply the last digit to the product
+                n = Math.floor(n / 10); // Remove the last digit
+            }
            
         }
     </script>
