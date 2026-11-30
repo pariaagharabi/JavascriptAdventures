@@ -110,8 +110,9 @@
                 return;
             }
 
-            
-        })
+            const isPerfect = isPerfectSquare(num);
+            resultElement.textContent = isPerfect ? `${num} is a perfect square.` : `${num} is not a perfect square.`;
+        });
 
         function isPerfectSquare(num) {
             if (num < 0) return false; // Negative numbers cannot be perfect squares
