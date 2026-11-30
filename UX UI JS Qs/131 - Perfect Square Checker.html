@@ -96,7 +96,21 @@
 
     <script>
         document.getElementById("checkButton").addEventListener("click", () => {
+            const numberInput = document.getElementById("numberInput").value;
+            const resultElement = document.getElementById("result");
 
+            if (numberInput === "") {
+                resultElement.textContent = "Please enter a number.";
+                return;
+            }
+
+            const num = parseFloat(numberInput);
+            if (isNaN(num)) {
+                resultElement.textContent = "Invalid input. Please enter a valid number.";
+                return;
+            }
+
+            
         })
 
         function isPerfectSquare(num) {
