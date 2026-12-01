@@ -39,7 +39,10 @@
                 document.getElementById("result").textContent = "Please enter a valid non-negative integer.";
                 return;
             }
-        })
+
+            const product = productOfDigits(userInputNum);
+            document.getElementById("result").textContent = `The product of all digits of ${userInputNum} is: ${product}`;
+        });
 
         function productOfDigits(n) {
             if (n === 0) return 0; // If the number is 0, return 0 as the product
