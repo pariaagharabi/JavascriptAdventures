@@ -24,10 +24,17 @@
                 </div>
                 <button id="calculateButton">Calculate Product</button>
             </main>
+
+            <div class="outputContainer">
+                <h2>Result:</h2>
+                <p id="result"></p>
+            </div>
         </div>
     </div>
 
     <script>
+        document.getElementById("calculateButton")
+
         function productOfDigits(n) {
             if (n === 0) return 0; // If the number is 0, return 0 as the product
             let product = 1;
