@@ -34,7 +34,11 @@
 
     <script>
         document.getElementById("calculateButton").addEventListener("click", ()=>{
-            
+            const userInputNum = parseInt(document.getElementById("numberInput").value);
+            if (isNaN(userInputNum) || userInputNum < 0) {
+                document.getElementById("result").textContent = "Please enter a valid non-negative integer.";
+                return;
+            }
         })
 
         function productOfDigits(n) {
