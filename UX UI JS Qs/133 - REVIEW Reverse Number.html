@@ -35,6 +35,9 @@
     <script>
         document.getElementById.addEventListener("click", ()=>{
             const inputNumber = document.getElementById("inputNumber").value;
+            const reversedNumber = reverseNumber(parseInt(inputNumber));
+
+            document.getElementById("output").textContent = reversedNumber;
         });
 
         function reverseNumber(num) {
