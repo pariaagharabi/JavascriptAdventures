@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>REVIEW - Reverse Number</title>
     <style>
-
+        :is(*, *::before, *::after) {
+            box-sizing: border-box;
+        }
     </style>
 </head>
 
@@ -33,7 +35,7 @@
     </div>
 
     <script>
-        document.getElementById("reverseButton").addEventListener("click", ()=>{
+        document.getElementById("reverseButton").addEventListener("click", () => {
             const inputNumber = document.getElementById("inputNumber").value;
             const reversedNumber = reverseNumber(parseInt(inputNumber));
 
