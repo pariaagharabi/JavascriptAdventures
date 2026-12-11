@@ -35,7 +35,13 @@
 
     <script>
         function sumDigitToSignalDigit(orgNum) {
-
+            const userInput = document.getElementById('numberInput').value;
+            let sum = 0;
+            while (userInput > 0) {
+                sum += userInput % 10;
+                userInput = Math.floor(userInput / 10);
+            }
+            return sum;
         }
     </script>
 
