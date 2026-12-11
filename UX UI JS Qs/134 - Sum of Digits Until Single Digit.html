@@ -34,7 +34,11 @@
     </div>
 
     <script>
-        document.addEventListener("calculateButton")
+        document.getElementById("calculateButton").addEventListener("click", function() {
+            // const userInput = document.getElementById("numberInput").value;
+            // const result = sumDigitsToSingleDigit(userInput);
+            // document.getElementById("result").textContent = result;
+        });
 
         function sumDigitsToSingleDigit(num) {
             // Convert to number and handle non-numeric input
