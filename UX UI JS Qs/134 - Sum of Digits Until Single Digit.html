@@ -34,18 +34,29 @@
     </div>
 
     <script>
-        function sumDigitToSignalDigit(orgNum) {
-            const userInput = document.getElementById('numberInput').value;
-            let sum = 0;
-            while (userInput > 0) {
-                sum += userInput % 10;
-                userInput = Math.floor(userInput / 10);
+        function sumDigitsToSingleDigit(num) {
+            // Convert to number and handle non-numeric input
+            let n = Math.abs(Number(num));
+
+            if (isNaN(n) || !isFinite(n)) {
+                return 0; // or throw an error, depending on your needs
             }
-            return sum;
+
+            // Repeatedly sum digits until we get a single digit
+            while (n > 9) {
+                let sum = 0;
+                while (n > 0) {
+                    sum += n % 10;
+                    n = Math.floor(n / 10);
+                }
+                n = sum;
+            }
+
+            return n;
         }
 
         // Example usage:
-        console.log(sumDigitToSignalDigit(38)); // Output: 2
+        console.log(sumDigitsToSingleDigit(38)); // Output: 2
     </script>
 
 </body>
