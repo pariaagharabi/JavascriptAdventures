@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sum of Digits Until Single Digit</title>
     <style>
-
+        :is(*, *::before, *::after) {
+            box-sizing: border-box;
+        }
     </style>
 
 </head>
@@ -34,7 +36,7 @@
     </div>
 
     <script>
-        document.getElementById("calculateButton").addEventListener("click", function() {
+        document.getElementById("calculateButton").addEventListener("click", function () {
             const userInput = document.getElementById("numberInput").value;
             const result = sumDigitsToSingleDigit(userInput);
             document.getElementById("result").textContent = result;
