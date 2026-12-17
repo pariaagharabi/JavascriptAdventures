@@ -35,6 +35,21 @@
 
     <script>
 
+        function isAbundantNumber(num) {
+            if (num <= 0) return false; // Abundant numbers are positive integers
+
+            let sumOfDivisors = 0;
+
+            // Calculate the sum of proper divisors
+            for (let i = 1; i <= Math.floor(num / 2); i++) {
+                if (num % i === 0) {
+                    sumOfDivisors += i;
+                }
+            }
+
+            return sumOfDivisors > num;
+        }
+
     </script>
 
 </body>
