@@ -13,7 +13,21 @@
 <body>
 
     <script>
+        function generateFibonacci(n) {
+            let fibSequence = [];
+            let a = 0, b = 1, nextTerm;
 
+            for (let i = 0; i < n; i++) {
+                fibSequence.push(a);
+                nextTerm = a + b;
+                a = b;
+                b = nextTerm;
+            }
+
+            return fibSequence;
+        }
+
+        
     </script>
 
 </body>
