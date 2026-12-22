@@ -33,8 +33,15 @@
     </div>
 
     <script>
-        document.getElementById("generateBtn").addEventListener("click", ()=>{
+        document.getElementById("generateBtn").addEventListener("click", () => {
+            const numTerms = parseInt(document.getElementById("numTerms").value);
+            if (isNaN(numTerms) || numTerms < 1) {
+                alert("Please enter a valid positive integer.");
+                return;
+            }
 
+            const fibonacciSequence = generateFibonacci(numTerms);
+            document.getElementById("output").textContent = fibonacciSequence.join(", ");
         });
 
         function generateFibonacci(n) {
