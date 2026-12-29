@@ -36,8 +36,10 @@
 
     <script>
         document.getElementById("countButton").addEventListener("click", ()=>{
-            
-        })
+            const numberInput = document.getElementById("numberInput").value;
+            const digitCount = countDigits(numberInput);
+            document.getElementById("result").innerText = `The number of digits in ${numberInput} is: ${digitCount}`;
+        });
 
         function countDigits(orgNum) {
             // Convert the number to a string and get its length
